@@ -1,0 +1,47 @@
+.shell {
+    background: transparent;
+}
+
+.header {
+    background: rgba(15, 15, 26, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    background: rgba(15, 15, 26, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navContent {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.navLink {
+    border-radius: 8px;
+    margin-bottom: 4px;
+    transition: all 0.2s ease;
+}
+
+.navLink:hover {
+    background: rgba(124, 58, 237, 0.1);
+}
+
+.navLink[data-active="true"] {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%);
+    border-left: 3px solid #a855f7;
+}
+
+.main {
+    background: transparent;
+}
